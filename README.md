@@ -51,3 +51,27 @@ This repository is intended for educational RF research. Active radio interferen
 ## 👨‍💻 Project Status
 
 Educational prototype and ongoing development.
+
+ESP32 DevKit V1 – NRF24L01+ Connection Layout
+NRF24L01+ → ESP32 DevKit V1
+NRF24L01+       ESP32 DevKit V1
+--------------------------------
+VCC       --->  3V3
+GND       --->  GND
+CE        --->  GPIO 4
+CSN       --->  GPIO 5
+SCK       --->  GPIO 18
+MOSI      --->  GPIO 23
+MISO      --->  GPIO 19
+IRQ       --->  Not Connected
+
+
+Power Supply Connections
+Battery (+)  ---> TP4056 B+
+Battery (-)  ---> TP4056 B-
+
+Regulated 5V (+) ---> ESP32 VIN / 5V
+Regulated GND    ---> ESP32 GND
+
+Regulated 3.3V (+) ---> NRF24L01+ VCC
+GND                ---> NRF24L01+ GND
